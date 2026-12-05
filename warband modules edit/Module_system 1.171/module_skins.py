@@ -175,8 +175,9 @@ skins = [
     [("womanface_young",0xffe3e8ef,["hair_blonde"],[0xffffffff, 0xffb04717, 0xff502a19, 0xff19100c]),
      ("womanface_b",0xffdfdfdf,["hair_blonde"],[0xffa5481f, 0xff502a19, 0xff19100c, 0xff0c0d19]),
      ("womanface_a",0xffe8dfe5,["hair_blonde"],[0xff502a19, 0xff19100c, 0xff0c0d19]),
-     ("womanface_brown",0xff5C3C28,["hair_blonde"],[0xff847052, 0xff847052, 0xff847052, 0xff847052]),
+     ("womanface_brown",0xffaf9f7e,["hair_blonde"],[0xff19100c, 0xff0c0d19, 0xff007080c]),
      ("womanface_african",0xff808080,["hair_blonde"],[0xff120808, 0xff007080c]),
+     ("womanface_shahdee",0xff5C3C28,["hair_blonde"],[0xff847052, 0xff847052, 0xff847052, 0xff847052]), #Shahdee (cicatriz)
 #     ("womanface_midage",0xffe5eaf0,["hair_black","hair_brunette","hair_red","hair_white"],[0xffffcded, 0xffbbcded, 0xff99eebb]),
      ],#woman_face_textures
     [(voice_die,"snd_woman_die"),(voice_hit,"snd_woman_hit"),(voice_yell,"snd_woman_yell")], #voice sounds

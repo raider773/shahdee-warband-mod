@@ -960,7 +960,7 @@ troops = [
   ["npc17","Shahdee","Shahdee",tf_female|tf_hero|tf_unmoveable_in_party_window, 0, reserved, fac_commoners,[itm_rawhide_coat,itm_hunter_boots,itm_staff],
    str_9|agi_9|int_6|cha_6|level(1),wp_two_handed(80) | wp(60),knows_ironflesh_2|
    knows_power_strike_3|knows_power_throw_2|knows_weapon_master_3|knows_athletics_2|knows_riding_1,
-   0x0000000000003003291a6124c389a24300000000001d36b60000000000000000],
+   0x0000000000005004291a6124c389a24300000000001d36b60000000000000000],
 #NPC system changes end
 
 #governers olgrel rasevas                                                                        Horse          Bodywear                Footwear_in                     Footwear_out                    Armor                       Weapon                  Shield                  Headwaer
